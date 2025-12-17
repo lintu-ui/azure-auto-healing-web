@@ -1,0 +1,16 @@
+# Local terraform directories
+.terraform/
+
+# .tfstate files (These contain sensitive data/passwords)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+
+# Variables files
+*.tfvars
+*.tfvars.json
+
+# Environment variables
+.env
